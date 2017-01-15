@@ -7,7 +7,8 @@ The priorities of the projects are:<br/>
 2. Robustness<br/>
 3. Usability<br/>
 4. Speed<br/>
-5. Features
+5. Features<br/>
+6. Save storage
 
 ## current features
 1. Supporting SVG lines and paths
